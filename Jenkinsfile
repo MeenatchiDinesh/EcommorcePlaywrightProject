@@ -17,7 +17,7 @@ pipeline {
         stage('Run Tests') {
             steps {
                 script {
-                    def status = bat(
+                    def status = sh(
                         script: 'npx playwright test',
                         returnStatus: true
                     )
